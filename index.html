@@ -1,77 +1,440 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="A refined stay in Guwahati. Explore Majestic Inn room options and plan your stay." />
-  <title>Majestic Inn | A Refined Stay in Guwahati</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hotel X — a refined hotel concept featuring thoughtfully designed rooms and modern comforts.">
+  <meta name="theme-color" content="#10251f">
+  <title>Hotel X | A Stay to Remember</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <div class="demo-ribbon">WEBSITE CONCEPT · DEMO PREVIEW</div>
+
+  <!-- HEADER -->
   <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Majestic Inn home">
-      <span class="brand-mark">M</span>
-      <span class="brand-name">MAJESTIC <small>INN · GUWAHATI</small></span>
+
+    <a class="brand" href="#top" aria-label="Hotel X home">
+      <span class="brand-mark">X</span>
+      <span class="brand-copy">
+        <span class="brand-name">HOTEL X</span>
+        <span class="brand-concept">DEMO HOTEL CONCEPT</span>
+      </span>
     </a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="#stay">Stay</a><a href="#about">About</a><a href="#experiences">Explore</a><a href="#contact">Contact</a>
-      <a class="nav-cta" href="#booking">Enquire Now <span>↗</span></a>
+
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="mainNav" aria-label="Main navigation">
+      <a class="active" href="#top">Home</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#about">About</a>
+      <a href="#amenities">Amenities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
     </nav>
+
+    <a class="nav-cta" href="#contact">Enquire Now <span>→</span></a>
+
   </header>
 
 
   <main>
-    <section class="hero">
-      <div class="hero-image" role="img" aria-label="Warm, inviting boutique hotel room"></div>
+
+    <!-- 01 HOME / HERO -->
+    <section class="hero" aria-label="Welcome to Hotel X">
+
       <div class="hero-shade"></div>
-      <div class="hero-content reveal">
-        <p class="eyebrow light">YOUR GUWAHATI ADDRESS</p>
-        <h1>A stay to feel<br><em>at ease.</em></h1>
-        <p class="hero-copy">A welcoming place to pause, settle in and experience Guwahati at your own pace.</p>
-        <div class="hero-actions"><a class="button button-gold" href="#stay">Discover Your Stay <span>↗</span></a><a class="text-link light-link" href="#about">Discover Majestic Inn <span>↓</span></a></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">A REFINED HOTEL EXPERIENCE</p>
+
+        <h1>
+          Experience Comfort<br>
+          in Every <em>Stay.</em>
+        </h1>
+
+        <p class="hero-copy">
+          A welcoming retreat designed for relaxation,
+          thoughtful hospitality and memorable moments.
+        </p>
+
+        <div class="hero-actions">
+          <a class="gold-btn" href="#rooms">
+            Explore Our Rooms <span>→</span>
+          </a>
+
+          <a class="outline-btn" href="#about">
+            Discover More <span>↓</span>
+          </a>
+        </div>
       </div>
-      <div class="hero-caption"><span>GUWAHATI, ASSAM</span><span>26°06'51.4"N · 91°42'41.6"E</span></div>
+
+      <div class="hero-bottom">
+
+        <div class="socials" aria-label="Social media icons for display only">
+          <span aria-label="Facebook">f</span>
+          <span aria-label="Instagram">◎</span>
+          <span aria-label="Twitter">𝕏</span>
+        </div>
+
+        <div class="hero-caption">
+          <div>
+            <strong>01</strong>
+            <span>COMFORT</span>
+          </div>
+
+          <i></i>
+
+          <div>
+            <strong>02</strong>
+            <span>HOSPITALITY</span>
+          </div>
+
+          <i></i>
+
+          <div>
+            <strong>03</strong>
+            <span>EXPERIENCE</span>
+          </div>
+        </div>
+
+      </div>
     </section>
 
 
-    <section class="intro section-pad" id="about">
-      <div class="intro-top reveal"><span class="eyebrow">A PLACE TO CALL YOURS</span><span class="section-index">01 / WELCOME</span></div>
-      <div class="intro-grid">
-        <h2 class="reveal">Simple comforts.<br><em>Thoughtful stays.</em></h2>
-        <div class="intro-text reveal"><p>Whether you're visiting Guwahati for work, to see family or to discover the city, Majestic Inn offers a comfortable base to return to at the end of the day.</p><p>Make yourself at home, take your time and enjoy a stay shaped around what brings you here.</p><a href="#stay" class="text-link dark-link">Find your room <span>↗</span></a></div>
+    <!-- 02 ROOMS -->
+    <section class="rooms section-pad" id="rooms">
+
+      <div class="section-heading">
+        <p class="eyebrow dark">ACCOMMODATION</p>
+        <h2>Find Your Perfect <em>Room</em></h2>
+        <p>
+          Thoughtfully designed spaces for a relaxing and memorable stay.
+        </p>
       </div>
-      <div class="intro-photo reveal"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1800&q=85" data-fallback="assets/room-fallback.svg" alt="Hotel room with calm neutral interior" loading="lazy"><span class="photo-note">ROOM TO REST · SPACE TO RESET</span></div>
-    </section>
 
-
-    <section class="rooms section-pad" id="stay">
-      <div class="section-heading reveal"><div><p class="eyebrow">REST YOUR WAY</p><h2>Find your <em>room.</em></h2></div><p class="section-description">A selection of room categories to suit different kinds of stays. Contact us for room details and availability.</p></div>
       <div class="room-grid">
-        <article class="room-card reveal"><div class="room-image"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85" data-fallback="assets/room-fallback.svg" alt="Deluxe style hotel room" loading="lazy"><span class="room-number">01</span></div><div class="room-meta"><h3>Deluxe Room</h3><a href="#booking" class="circle-arrow" data-room="Deluxe Room" aria-label="Enquire about Deluxe Room">↗</a></div><p>A restful space for your city stay.</p></article>
-        <article class="room-card reveal"><div class="room-image"><img src="https://images.unsplash.com/photo-1566665797738-1674de7a421a?auto=format&fit=crop&w=1000&q=85" data-fallback="assets/room-fallback.svg" alt="Comfortable superior hotel room" loading="lazy"><span class="room-number">02</span></div><div class="room-meta"><h3>Super Deluxe</h3><a href="#booking" class="circle-arrow" data-room="Super Deluxe Room" aria-label="Enquire about Super Deluxe Room">↗</a></div><p>Extra room to unwind and recharge.</p></article>
-        <article class="room-card reveal"><div class="room-image"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=85" data-fallback="assets/room-fallback.svg" alt="Elegant double hotel bedroom" loading="lazy"><span class="room-number">03</span></div><div class="room-meta"><h3>Executive Double</h3><a href="#booking" class="circle-arrow" data-room="Executive Double Room" aria-label="Enquire about Executive Double Room">↗</a></div><p>Comfort and simplicity for two.</p></article>
-        <article class="room-card reveal"><div class="room-image"><img src="https://images.unsplash.com/photo-1595576508898-6f4b7e1e9f3c?auto=format&fit=crop&w=1000&q=85" data-fallback="assets/room-family-fallback.svg" alt="Hotel room with multiple beds" loading="lazy"><span class="room-number">04</span></div><div class="room-meta"><h3>Executive Triple</h3><a href="#booking" class="circle-arrow" data-room="Executive Triple Room" aria-label="Enquire about Executive Triple Room">↗</a></div><p>Space for friends or family travelling together.</p></article>
-        <article class="room-card reveal"><div class="room-image"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=85" data-fallback="assets/room-family-fallback.svg" alt="Spacious family hotel accommodation" loading="lazy"><span class="room-number">05</span></div><div class="room-meta"><h3>Quad Room</h3><a href="#booking" class="circle-arrow" data-room="Quad Room" aria-label="Enquire about Quad Room">↗</a></div><p>Stay together with a little more space.</p></article>
+
+        <article class="room-card">
+          <div class="room-image">
+            <img src="assets/room-a.jpg" alt="Deluxe hotel room" loading="lazy">
+          </div>
+          <div class="room-info">
+            <span class="room-number">01</span>
+            <h3>Deluxe Room</h3>
+            <p>A restful space with all the essentials for a comfortable stay.</p>
+            <a href="#contact">Discover Room <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div class="room-image">
+            <img src="assets/room-b.jpg" alt="Super deluxe hotel room" loading="lazy">
+          </div>
+          <div class="room-info">
+            <span class="room-number">02</span>
+            <h3>Super Deluxe</h3>
+            <p>Extra space, warm interiors and thoughtful details.</p>
+            <a href="#contact">Discover Room <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div class="room-image">
+            <img src="assets/room-c.jpg" alt="Executive double room" loading="lazy">
+          </div>
+          <div class="room-info">
+            <span class="room-number">03</span>
+            <h3>Executive Double</h3>
+            <p>A comfortable setting for couples and business travellers.</p>
+            <a href="#contact">Discover Room <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div class="room-image">
+            <img src="assets/room-d.jpg" alt="Executive triple room" loading="lazy">
+          </div>
+          <div class="room-info">
+            <span class="room-number">04</span>
+            <h3>Executive Triple</h3>
+            <p>More room to relax with family or friends.</p>
+            <a href="#contact">Discover Room <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <div class="room-image">
+            <img src="assets/room-e.jpg" alt="Quad family room" loading="lazy">
+          </div>
+          <div class="room-info">
+            <span class="room-number">05</span>
+            <h3>Quad Room</h3>
+            <p>A spacious choice for a comfortable group stay.</p>
+            <a href="#contact">Discover Room <span>→</span></a>
+          </div>
+        </article>
+
       </div>
-      <p class="small-note">Room photos are illustrative stock imagery for this website demo. Room names are based on publicly listed categories; please confirm actual layouts and inclusions with the hotel.</p>
     </section>
 
 
-    <section class="feature-band" id="experiences"><div class="feature-image"><img src="https://images.unsplash.com/photo-1602214434137-8a6e9a4a1c3a?auto=format&fit=crop&w=1600&q=85" data-fallback="assets/guwahati-fallback.svg" alt="Guwahati city and local scenery" loading="lazy"></div><div class="feature-copy reveal"><p class="eyebrow light">A CITY TO DISCOVER</p><h2>Stay close to<br><em>what matters.</em></h2><p>From local food and everyday city life to memorable cultural landmarks, Guwahati offers plenty to explore. Make Majestic Inn your starting point for discovering the city and beyond.</p><a class="text-link light-link" href="https://www.google.com/maps/search/?api=1&query=Majestic+Inn+Kunja+Path+Garchuk+Guwahati+Assam" target="_blank" rel="noopener">Find us on the map <span>↗</span></a></div></section>
+    <!-- 03 ABOUT -->
+    <section class="feature-band" id="about">
+
+      <div class="city-image" role="img" aria-label="Scenic city view"></div>
+
+      <div class="about-panel">
+
+        <p class="eyebrow">THE HOTEL X EXPERIENCE</p>
+
+        <h2>
+          A Stay to<br>
+          <em>Remember.</em>
+        </h2>
+
+        <p>
+          A thoughtful blend of comfort, hospitality and convenience.
+          Every detail is designed to make your stay relaxing and enjoyable.
+        </p>
+
+        <a class="outline-btn small" href="#contact">
+          Know More <span>→</span>
+        </a>
+
+      </div>
+
+    </section>
 
 
-    <section class="comfort section-pad"><div class="section-heading reveal"><div><p class="eyebrow">THE ESSENTIALS</p><h2>Comfort, covered.</h2></div><p class="section-description">The little things that make settling in feel easy. Featuring air-conditioned rooms, an in-house restaurant, complimentary breakfast, lift access and 24×7 power backup. Please confirm current availability directly before booking.</p></div><div class="comfort-list reveal"><div><span class="comfort-icon">01</span><h3>Air-conditioned rooms</h3><p>Relax in a cool, comfortable room.</p></div><div><span class="comfort-icon">02</span><h3>Private bathrooms</h3><p>Convenience and privacy throughout your stay.</p></div><div><span class="comfort-icon">03</span><h3>In-house restaurant</h3><p>Dining available within the hotel.</p></div><div><span class="comfort-icon">04</span><h3>Guest conveniences</h3><p>Lift access and 24-hour power backup.</p></div></div></section>
+    <!-- 04 AMENITIES -->
+    <section class="amenities-section" id="amenities">
+
+      <div class="amenities-heading">
+
+        <p class="eyebrow dark">THOUGHTFUL COMFORTS</p>
+
+        <h2>
+          Everything You Need for a
+          <em>Comfortable Stay.</em>
+        </h2>
+
+        <p>
+          Enjoy convenient facilities designed around your comfort.
+        </p>
+
+      </div>
+
+      <div class="amenity-list">
+
+        <div class="amenity">
+          <span>❄</span>
+          <small>Air Conditioned Rooms</small>
+        </div>
+
+        <div class="amenity">
+          <span>♨</span>
+          <small>Restaurant</small>
+        </div>
+
+        <div class="amenity">
+          <span>☕</span>
+          <small>Breakfast</small>
+        </div>
+
+        <div class="amenity">
+          <span>↕</span>
+          <small>Lift Access</small>
+        </div>
+
+        <div class="amenity">
+          <span>ϟ</span>
+          <small>Power Backup</small>
+        </div>
+
+      </div>
+
+    </section>
 
 
-    <section class="booking section-pad" id="booking"><div class="booking-grid"><div class="booking-copy reveal"><p class="eyebrow light">LET'S PLAN YOUR STAY</p><h2>Your Guwahati<br><em>stay begins here.</em></h2><p>Share your travel dates and room preference. Our team can follow up with availability and details.</p><div class="booking-address"><span class="mini-line"></span><p>MAJESTIC INN<br>Kunja Path, near SBOA School<br>Garchuk, Guwahati, Assam 781035<br><br><strong>Call for reservations</strong><br><a href="tel:+918099238722">+91 80992 38722</a><br><a href="tel:+918101811815">+91 81018 11815</a></p></div></div><form class="booking-form reveal" id="enquiry-form"><label for="guest-name">Your name</label><input id="guest-name" name="name" type="text" placeholder="Full name" required><label for="guest-email">Email or phone</label><input id="guest-email" name="contact" type="text" placeholder="How can we reach you?" required><div class="form-row"><div><label for="arrival">Check-in</label><input id="arrival" name="arrival" type="date"></div><div><label for="departure">Check-out</label><input id="departure" name="departure" type="date"></div></div><label for="room-type">Room preference</label><select id="room-type" name="room"><option value="">Select a room type</option><option>Deluxe Room</option><option>Super Deluxe Room</option><option>Executive Double Room</option><option>Executive Triple Room</option><option>Quad Room</option><option>Any available room</option></select><label for="message">Anything else?</label><textarea id="message" name="message" rows="3" placeholder="Guests, special requests, questions…"></textarea><button class="button button-gold form-submit" type="submit">Send Enquiry <span>↗</span></button><p class="form-hint">Demo form: opens your email app with the enquiry details. No booking is confirmed.</p></form></div></section>
+   
+<!-- 05 GALLERY -->
+<section class="gallery-section section-pad" id="gallery">
+
+  <div class="gallery-heading">
+
+    <div>
+      <p class="eyebrow dark">A GLIMPSE OF HOTEL X</p>
+      <h2>Spaces made for <em>unwinding.</em></h2>
+    </div>
+
+    <p class="gallery-description">
+      Explore our rooms and suites, inviting dining spaces
+      and relaxing facilities, thoughtfully designed for
+      a comfortable experience.
+    </p>
+
+  </div>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-item">
+      <img src="assets/hero-bedroom.jpg"
+           alt="Hotel X rooms and suites"
+           loading="lazy">
+      <span>ROOMS & SUITES</span>
+    </div>
+
+    <div class="gallery-item">
+      <img src="assets/restaurant.jpg"
+           alt="Hotel X restaurant"
+           loading="lazy">
+      <span>RESTAURANT</span>
+    </div>
+
+    <div class="gallery-item">
+      <img src="assets/swimming-pool.jpg"
+           alt="Hotel X swimming pool"
+           loading="lazy">
+      <span>SWIMMING POOL</span>
+    </div>
+
+    <div class="gallery-item">
+      <img src="assets/room-f.jpg"
+           alt="Hotel X hotel interiors"
+           loading="lazy">
+      <span>HOTEL INTERIORS</span>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+    <!-- 06 CONTACT -->
+    <section class="contact section-pad" id="contact">
+
+      <div class="contact-intro">
+
+        <p class="eyebrow dark">PLAN YOUR VISIT</p>
+
+        <h2>
+          Enquire About<br>
+          Your <em>Stay.</em>
+        </h2>
+
+        <p>
+          Share your travel details and room preference.
+          This demonstration form does not make real bookings.
+        </p>
+
+        <div class="contact-note">
+          <span class="note-icon">✦</span>
+          <span>We look forward to welcoming you.</span>
+        </div>
+
+      </div>
+
+
+      <form id="enquiryForm">
+
+        <div class="form-heading">
+          <h3>Stay Enquiry</h3>
+          <p>Complete the details below.</p>
+        </div>
+
+        <div class="form-grid">
+
+          <label>
+            <span>Guest name</span>
+            <input name="name" type="text" placeholder="Your name" required>
+          </label>
+
+          <label>
+            <span>Phone number</span>
+            <input name="phone" type="tel" placeholder="Your phone number" required>
+          </label>
+
+          <label>
+            <span>Check-in date</span>
+            <input name="checkin" type="date" required>
+          </label>
+
+          <label>
+            <span>Check-out date</span>
+            <input name="checkout" type="date" required>
+          </label>
+
+          <label class="full-field">
+            <span>Room preference</span>
+            <select name="room" required>
+              <option value="">Select a room</option>
+              <option>Deluxe Room</option>
+              <option>Super Deluxe</option>
+              <option>Executive Double</option>
+              <option>Executive Triple</option>
+              <option>Quad Room</option>
+            </select>
+          </label>
+
+        </div>
+
+        <button class="gold-btn submit-btn" type="submit">
+          Send Enquiry <span>→</span>
+        </button>
+
+        <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+
+      </form>
+
+    </section>
+
   </main>
 
-  <footer class="footer" id="contact"><div class="footer-main"><a class="brand footer-brand" href="#top"><span class="brand-mark">M</span><span class="brand-name">MAJESTIC <small>INN · GUWAHATI</small></span></a><p>A welcoming place to stay<br>in Guwahati, Assam.</p><a class="text-link light-link" href="https://www.google.com/maps/search/?api=1&query=Majestic+Inn+Kunja+Path+Garchuk+Guwahati+Assam" target="_blank" rel="noopener">Get directions <span>↗</span></a></div><div class="footer-bottom"><span>© <span id="year"></span> Majestic Inn · Website concept demo</span><a href="#top">Back to top ↑</a><span>DESIGNED AS A WEBSITE CONCEPT</span></div></footer>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="footer-main">
+
+      <a class="brand footer-brand" href="#top" aria-label="Hotel X home">
+        <span class="brand-mark">X</span>
+        <span class="brand-copy">
+          <span class="brand-name">HOTEL X</span>
+          <span class="brand-concept">DEMO HOTEL CONCEPT</span>
+        </span>
+      </a>
+
+      <p class="footer-tag">A memorable stay awaits you.</p>
+
+      <div class="footer-socials" aria-label="Social media icons for display only">
+        <span>f</span>
+        <span>◎</span>
+        <span>𝕏</span>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <small>© 2026 Hotel X. Demonstration website.</small>
+      <a href="#top">Back to top ↑</a>
+      <small class="demo-label">DEMO CONCEPT</small>
+    </div>
+
+  </footer>
+
   <script src="script.js"></script>
+
 </body>
 </html>
