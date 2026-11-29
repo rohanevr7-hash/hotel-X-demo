@@ -1,2 +1,2 @@
-# majestic-inn-demo
-Majestic Inn premium hotel website demo
+# hotel-x-demo
+ hotel X website demo
